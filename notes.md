@@ -1,3 +1,9 @@
+# 1.8.1
+- A new rainy sky: clouds close in, the light turns grey and roads look wet. Clear days have softer clouds.
+- Swinging from rope to rope works: you catch the next one, even at speed.
+- Water on your screen in the rain is small drops now, not big blue boxes.
+- To change the sky: Options, Video Settings, Shader Packs, Shader Pack Settings.
+
 # 1.8.0
 - Look down and you see your own body. Hold Left Alt to look around while you walk.
 - Poofy leaves on trees. If you played before: Options, Resource Packs, and switch on Better Leaves.

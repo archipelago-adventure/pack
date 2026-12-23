@@ -54,7 +54,7 @@ hash = "16ef0215dd9a9f7e4139ed15355e9149006f8389d568868a66b075bf57a1202f"
 
 [[files]]
 file = "config/coldsweat/client.toml"
-hash = "ca525ff0fca20570a5a705af9305584f39d1d66ac94ccab4b8d7b1602fbf740d"
+hash = "f1f5ecfb8d8af1f5cbfc48d7e3050a5c6a3bd2f8d7e67d95563f887687c64a50"
 
 [[files]]
 file = "config/coldsweat/disabled_mods.txt"
@@ -510,7 +510,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "mods/adventure_dialogue-1.0.0.jar"
-hash = "9d76c38a21198d7cbb9f7c6124e4641db410f65091672fe6bd247e0b0e912f87"
+hash = "32ad5aa15bb0c2c628042ee0d723fb2938124806dbbebe0fcbe1300fc467f8ea"
 
 [[files]]
 file = "mods/aether-1.21.1-1.5.10-neoforge.pw.toml"
@@ -1010,6 +1010,11 @@ metafile = true
 file = "resourcepacks/faithful-32x---1.21.1.pw.toml"
 hash = "389fab03f84fb762bd82b5143e1d8ea584c3927c090dd1198c1db64e3e183055"
 metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "b10c4c9136272efb0249d8b58a454bcd57e59d2da962060649cae14ee4b1acb3"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementaryreimagined_r5.10.1.pw.toml"
