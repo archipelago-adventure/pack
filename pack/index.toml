@@ -510,7 +510,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "mods/adventure_dialogue-1.0.0.jar"
-hash = "b77270b4fbd32f7bc53b553fa8f625b897e8b55ff9677937941a498c658d4e2f"
+hash = "9d76c38a21198d7cbb9f7c6124e4641db410f65091672fe6bd247e0b0e912f87"
 
 [[files]]
 file = "mods/aether-1.21.1-1.5.10-neoforge.pw.toml"
@@ -635,6 +635,21 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
 hash = "5def4287a3dd66c50606d63b125f140ab2e3845be0041226c1965f206061b188"
+metafile = true
+
+[[files]]
+file = "mods/diagonalfences-v21.1.1-1.21.1-neoforge.pw.toml"
+hash = "09f9953315bf8abb3bd7dea40ae8ddf4709130c92ca8df4766c0094d2e0964d7"
+metafile = true
+
+[[files]]
+file = "mods/diagonalwalls-v21.1.2-1.21.1-neoforge.pw.toml"
+hash = "b88621fc1fb8d5abb186695678a3e92f3cb04344322a29fa8f7a1feb6c5764c2"
+metafile = true
+
+[[files]]
+file = "mods/diagonalwindows-v21.1.1-1.21.1-neoforge.pw.toml"
+hash = "2f61261e9a81bde2dbc8d89445db53eb901a2d65038759b38a008ba291617008"
 metafile = true
 
 [[files]]
@@ -867,6 +882,11 @@ hash = "b799e59fa057fffa21674ec6d3417e91cd7fda0352590c5f33db7f9a0a60063c"
 metafile = true
 
 [[files]]
+file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.pw.toml"
+hash = "1d4871b571be1e84dde7cd6ea6789ebedb80ed4845bc06e574027998e1459d32"
+metafile = true
+
+[[files]]
 file = "mods/railways-0.2.1+neoforge-mc1.21.1.pw.toml"
 hash = "81acee26d4feb2df3351c4f7b1309951d79ffada106d7190e5fd68cb7c697b27"
 metafile = true
@@ -978,8 +998,13 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f55f8a69b7f553faeee613c700e30ffd6cd51c98ec94caba8fac8d8a3557edae"
+hash = "b5af7a37560c95c48d159c5060ff9f2a885b6553f8239b01acc034f0985a5067"
 preserve = true
+
+[[files]]
+file = "resourcepacks/better-leaves-9.6.pw.toml"
+hash = "e9a6f1122c0b3ceff41f46226889930b93607130d0a1d2366f020ecd9f296ada"
+metafile = true
 
 [[files]]
 file = "resourcepacks/faithful-32x---1.21.1.pw.toml"

@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","file/Faithful 32x - 1.21.1.zip","moonlight:merged_pack"]
+resourcePacks:["vanilla","mod_resources","file/Faithful 32x - 1.21.1.zip","file/Better-Leaves-9.6.zip","moonlight:merged_pack"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
