@@ -21,6 +21,10 @@ file = "config/aquaculture-common.toml"
 hash = "e8d9fdd5fe9b62b1dc3019fdb9489406654f0336d05bc23f217a1152ad0efe24"
 
 [[files]]
+file = "config/archipelago-graphics.txt"
+hash = "c087e46ded00751e899615c8c323b6b3fb524cb266f2e8485a044a9b6f237ec4"
+
+[[files]]
 file = "config/bettercombat/client.json5"
 hash = "2d853633deff976b16e7e973c168134886fe8c06ec5108a077d835db97b5ff18"
 

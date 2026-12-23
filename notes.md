@@ -1,3 +1,7 @@
+# 1.8.2
+- Choose your graphics in the launcher: Low, Medium, High or Ultra. Low is much faster on older PCs. "My own" puts your old settings back.
+- If you don't choose, nothing changes. No Graphics line yet? Close the launcher and open it again.
+
 # 1.8.1
 - A new rainy sky: clouds close in, the light turns grey and roads look wet. Clear days have softer clouds.
 - Swinging from rope to rope works: you catch the next one, even at speed.

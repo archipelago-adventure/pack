@@ -1,0 +1,33 @@
+# What Low, Medium, High and Ultra change in the launcher. High is how the pack is made to look.
+# setting = Low | Medium | High | Ultra
+
+[options.txt]
+renderDistance = 6 | 8 | 10 | 14
+simulationDistance = 6 | 8 | 12 | 12
+entityDistanceScaling = 0.5 | 0.75 | 1.0 | 1.25
+biomeBlendRadius = 1 | 2 | 2 | 3
+particles = 1 | 0 | 0 | 0
+
+[config/iris.properties]
+enableShaders = false | true | true | true
+
+[shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt]
+SHADOW_QUALITY = 0 | 1 | 2 | 2
+shadowDistance = 64.0 | 96.0 | 192.0 | 224.0
+WATER_REFLECT_QUALITY = 1 | 2 | 2 | 2
+BLOCK_REFLECT_QUALITY = 0 | 1 | 3 | 3
+LIGHTSHAFT_QUALI_DEFINE = 0 | 1 | 2 | 2
+DETAIL_QUALITY = 0 | 2 | 2 | 3
+CLOUD_QUALITY = 1 | 2 | 2 | 3
+ANISOTROPIC_FILTER = 0 | 0 | 0 | 8
+COLORED_LIGHTING = 0 | 0 | 0 | 256
+WORLD_SPACE_REFLECTIONS = -1 | -1 | -1 | 1
+ENTITY_SHADOW = -1 | -1 | 1 | 1
+RAIN_PUDDLES = 0 | 2 | 2 | 2
+
+[config/DistantHorizons.toml]
+client.advanced.graphics.quality.lodChunkRenderDistanceRadius = 64 | 128 | 192 | 256
+client.advanced.graphics.quality.horizontalQuality = "LOW" | "LOW" | "MEDIUM" | "HIGH"
+client.advanced.graphics.quality.verticalQuality = "LOW" | "LOW" | "LOW" | "MEDIUM"
+common.multiThreading.numberOfThreads = 1 | 1 | 2 | 4
+client.advanced.graphics.enableSsao = false | true | true | true
