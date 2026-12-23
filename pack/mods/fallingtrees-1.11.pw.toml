@@ -1,0 +1,12 @@
+name = "fallingtrees-1.11"
+filename = "fallingtrees-1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wc7bjBVi/versions/3HJjK5CO/fallingtrees-1.11.jar"
+hash-format = "sha512"
+hash = "d738c51973f80bf716c94177a642f2ca9986de1592e0fd6c6680c9a1f3abc96b127bd200f307a5d8cacfe9cf412309438a658aedee455de208a213ab8bcbe8f5"
+
+[update.modrinth]
+mod-id = "wc7bjBVi"
+version = "3HJjK5CO"

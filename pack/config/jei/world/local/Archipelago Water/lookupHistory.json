@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"simplyswords:runic_claymore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simplyswords:runic_longsword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sereneseasons:calendar"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

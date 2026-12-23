@@ -1,0 +1,14 @@
+[lightning]
+	#Percent of lightning strikes that actually happen. 100 = normal, 50 = half as many, 0 = none.
+	#Affects all lightning, including channeling tridents and /summon.
+	# Default: 100
+	# Range: 0 ~ 100
+	strikeChancePercent = 100
+	#Whether lightning sets blocks on fire. Normal fire still spreads either way
+	#(that's the doFireTick game rule).
+	startsFires = false
+
+[world]
+	#Wake up still water from WorldPainter the first time each chunk loads, so river
+	#waterfalls pour instead of standing as flat walls of water. Each chunk is only checked once.
+	settleWorldPainterWater = true

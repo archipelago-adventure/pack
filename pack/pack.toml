@@ -1,0 +1,12 @@
+name = "Archipelago Adventure (test server)"
+version = "1.7.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3dfbb5659d470aa738a43f084ae70964d406670bb034e96a3fb0acfee5b51751"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
