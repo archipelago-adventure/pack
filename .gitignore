@@ -2,4 +2,9 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/notes.md
 !/pack/
+!/launcher/
+/launcher/*
+!/launcher/launcher.jar
+!/launcher/launcher.version
