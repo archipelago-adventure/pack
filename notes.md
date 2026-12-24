@@ -1,3 +1,11 @@
+# 1.8.5
+- Look down and your feet really step: ahead, back and to the side, whichever way you go.
+- Fixed: opening your inventory while looking down no longer hides your head and arms.
+# For builders
+- Dungeons from a number: on your Workshop plot, type /dungeon seed. Pick a size, how hard and what kind, look at the map and build it. Every one can be finished.
+- Dungeon fights only wake in their own room, and a chest up high only opens from its own level.
+- Restore the land works everywhere on the map now.
+
 # 1.8.4
 - Darts from dungeon walls vanish soon after they land, so trap rooms don't slow the game down.
 # For builders
