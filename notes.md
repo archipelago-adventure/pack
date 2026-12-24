@@ -1,3 +1,10 @@
+# 1.8.4
+- Darts from dungeon walls vanish soon after they land, so trap rooms don't slow the game down.
+# For builders
+- Every building the wand makes is furnished: kitchens, bedrooms, workshops, guardrooms and more. Buildings you already placed stay as they are.
+- A Japanese style, with a house, temple hall, pagoda and torii gate. Any other building can use the style too.
+- Great Walls no longer leave a torch floating where they join.
+
 # 1.8.3
 - Look down and you see both your arms, with what you hold in your hands. They swing, block and walk with you.
 - The launcher shows if your server is on and who's playing. No status yet? Close the launcher and open it again.
