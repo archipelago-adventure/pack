@@ -11,3 +11,7 @@
 /launcher/*
 !/launcher/launcher.jar
 !/launcher/launcher.version
+!/getting-started.md
+!/download/
+/download/*
+!/download/Archipelago-Adventure-Launcher.zip
