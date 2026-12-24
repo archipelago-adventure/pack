@@ -321,6 +321,10 @@ file = "config/particlerain/config.json"
 hash = "d5f5479f36a9cd11d9a834f4539a4b08b1698146e0af49fa5a2be48646c6aac0"
 
 [[files]]
+file = "config/particlerain/particles.json"
+hash = "956172a76dc4ea87a6600c83a3999fecfca87d7e20b4d13c443fabd0ddbc7f0d"
+
+[[files]]
 file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
@@ -514,7 +518,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "mods/adventure_dialogue-1.0.0.jar"
-hash = "e932a60bc20e1e92a28a72afd27c3c400e053b69a944eefc0a2ed571efc911b1"
+hash = "66b0f085fc0f21117e06ed3e919a6baef88dd55223b44fbbb0e55feda7d2bcc0"
 
 [[files]]
 file = "mods/aether-1.21.1-1.5.10-neoforge.pw.toml"

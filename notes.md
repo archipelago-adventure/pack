@@ -1,3 +1,11 @@
+# 1.8.7
+- The story is here. You wake on the beach, make your face in peace, and follow the arrow. Act 1 takes a few hours, and there is a road north after it.
+- A market with seven people who have a day of their own, and the Little Ember: roulette, cards and dice on the beach by the wreck.
+- The first beach is safe, and only easy monsters walk the land right behind it.
+- Dig and fell trees where you like: far from what you've built, the land heals after you log out. Story places can't be broken.
+- Your arms hang at your sides. Less fog on the ground, and no shimmer when it rains.
+- No death markers on the map until you've had an Island Chart.
+
 # 1.8.6
 - Your legs have knees now. Each foot is put down and stays there while you walk, and stairs, jumps and ladders look right too. Look down or press F5.
 - Look down and the hand with your sword or tool hangs lower. It comes up when you use it.
