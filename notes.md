@@ -1,3 +1,8 @@
+# 1.8.6
+- Your legs have knees now. Each foot is put down and stays there while you walk, and stairs, jumps and ladders look right too. Look down or press F5.
+- Look down and the hand with your sword or tool hangs lower. It comes up when you use it.
+- It only changes how you look to yourself: jumps go exactly as far as before.
+
 # 1.8.5
 - Look down and your feet really step: ahead, back and to the side, whichever way you go.
 - Fixed: opening your inventory while looking down no longer hides your head and arms.
