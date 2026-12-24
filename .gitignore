@@ -3,6 +3,9 @@
 !/.gitattributes
 !/README.md
 !/notes.md
+!/news.md
+!/news/
+!/support.txt
 !/pack/
 !/launcher/
 /launcher/*

@@ -11,7 +11,7 @@ Mods by other people are not stored here. The list only names them, and they're 
 | Graphics choice | Low | Medium | High | Ultra |
 | System | Windows 10, 64-bit | Windows 10 or 11, 64-bit | Windows 10 or 11, 64-bit | Windows 10 or 11, 64-bit |
 | Processor | Intel i5-6500 or Ryzen 5 1400 | Intel i5-10400 or Ryzen 5 3600 | Intel i5-12400 or Ryzen 5 5600 | Intel i7-13700 or Ryzen 7 7800X3D |
-| Memory | 12 GB | 16 GB | 16 GB | 32 GB |
+| Memory | 16 GB | 16 GB | 16 GB | 32 GB |
 | Graphics card | GTX 1050 Ti or RX 570 (4 GB) | RTX 2060 or RX 6600 (6 GB) | RTX 3070 or RX 6800 (8 GB) | RTX 4080 or RX 7900 XT (16 GB) |
 | Free space | 5 GB | 5 GB | 8 GB | 10 GB |
 

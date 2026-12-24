@@ -1,3 +1,11 @@
+# 1.8.3
+- Look down and you see both your arms, with what you hold in your hands. They swing, block and walk with you.
+- The launcher shows if your server is on and who's playing. No status yet? Close the launcher and open it again.
+# For builders
+- Great Wall: joins onto a Great Gate, turns corners at towers, and you can walk along the top. It's in the wand under Ways.
+- Hotbar mix: Extend a surface with a random mix of the blocks in your hotbar. It's on the Copy page.
+- The Plan map draws every build at its exact size.
+
 # 1.8.2
 - Choose your graphics in the launcher: Low, Medium, High or Ultra. Low is much faster on older PCs. "My own" puts your old settings back.
 - If you don't choose, nothing changes. No Graphics line yet? Close the launcher and open it again.
