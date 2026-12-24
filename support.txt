@@ -1,0 +1,8 @@
+link=https://ko-fi.com/fnbros
+money=CA$
+goal=60
+raised=0
+month=each month
+text=Archipelago Adventure is free. Donations help pay for keeping the server on.
+thanks=
+rates=USD 0.6959, EUR 0.6519, GBP 0.5457, AUD 1.071, NZD 1.2949, JPY 112.606, BRL 3.9357, MXN 13.8746, INR 64.5928, PLN 2.8888, SEK 7.3165, CHF 0.6026
