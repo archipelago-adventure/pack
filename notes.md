@@ -1,3 +1,11 @@
+# 1.8.10
+Fixes from the first big playtest:
+- The main quest no longer gets stuck if you make the bundle's choice before you meet Marlo.
+- The Drowned Captain sleeps until the story reaches him.
+- Everybody who fought a boss shares the win, also if you fell on the way.
+- Shut dungeon doors push you back out. The lookout's view starts from anywhere on the top.
+- After a hearty meal your food icon turns gold. Your name is hidden while you crawl. New characters start with 50 Echoes.
+
 # 1.8.9
 - A new loading screen: scenes from the story, with the memory at the top left. The first part of loading is still the red screen.
 - Fighting has a direction now. Step left and the blade comes from the left, run in for a stab, right-click early to call a swing off, and press X to kick. Swings use a little stamina.
