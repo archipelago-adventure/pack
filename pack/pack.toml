@@ -1,11 +1,11 @@
 name = "Archipelago Adventure (test server)"
-version = "1.8.7"
+version = "1.8.9"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f8e413adcb0f3ae08a4fabe7a220637b4817db2d3560fdfd6c76f2689c1635a4"
+hash = "e55672cd18ea86e4bdb9d27773b29547b2f1506a575aeddb208bf9a68730aa1b"
 
 [versions]
 minecraft = "1.21.1"

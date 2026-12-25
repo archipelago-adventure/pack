@@ -1,3 +1,11 @@
+# 1.8.9
+- A new loading screen: scenes from the story, with the memory at the top left. The first part of loading is still the red screen.
+- Fighting has a direction now. Step left and the blade comes from the left, run in for a stab, right-click early to call a swing off, and press X to kick. Swings use a little stamina.
+- Your friends and the soldiers walk, bend their knees and swing the way you do. Armies wear their own land's armour, block, and keep some space.
+- The grapple lands with a clunk and a burst, and you hear the wind when you swing on a rope.
+- Food, water and warmth are small icons that only show when something changes. Your hearts are the same.
+- Four travellers walk the island by day and camp at night. Ask Ansel about the letter.
+
 # 1.8.7
 - The story is here. You wake on the beach, make your face in peace, and follow the arrow. Act 1 takes a few hours, and there is a road north after it.
 - A market with seven people who have a day of their own, and the Little Ember: roulette, cards and dice on the beach by the wreck.
