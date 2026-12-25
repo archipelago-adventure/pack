@@ -1,3 +1,9 @@
+# 1.8.11
+- A short list of the keys sits at the bottom right while you play. F6 hides it and brings it back.
+- Your inventory shows the Echoes you carry, in a plaque on its top edge. Click it to open your purse.
+- The food diversity button says "Food" and lines up with the rest.
+- Rooms you dig out and live in stay open: the land doesn't grow back close to what you built there.
+
 # 1.8.10
 Fixes from the first big playtest:
 - The main quest no longer gets stuck if you make the bundle's choice before you meet Marlo.
