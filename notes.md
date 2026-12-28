@@ -1,3 +1,12 @@
+# 1.8.12
+The story, from start to end:
+- A dungeon wing you solved stays solved after you die or walk out. Story dungeons are kept for two hours.
+- You can talk to Corin through the cell bars, and take the key from the jailer's table before you've met them.
+- Meet people in any order you like: no chapter of Act 1 is skipped any more. If yours was, Wren picks up where it should have been.
+- Talks remember what you've asked. New choices get a small star and sit on top.
+- A block you can't place somewhere stays in your hand.
+- The boat in the dunes can be dug out, for whoever finds all seven bottles.
+
 # 1.8.11
 - A short list of the keys sits at the bottom right while you play. F6 hides it and brings it back.
 - Your inventory shows the Echoes you carry, in a plaque on its top edge. Click it to open your purse.
