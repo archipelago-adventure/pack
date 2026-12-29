@@ -1,0 +1,175 @@
+{
+  "fog": {
+    "density": 0.1,
+    "gravity": 0,
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "weather": "ALWAYS",
+    "biomeList": {
+      "entries": [
+        "#c:is_wet",
+        "#c:is_spooky",
+        "#c:climate_wet"
+      ],
+      "isWhitelist": true
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:dirt",
+        "#minecraft:substrate_overworld"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "spriteLocations": [
+      "particlerain:fog_translucent"
+    ],
+    "rotationType": "HORIZONTAL",
+    "renderType": "BLENDED",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "fadeType": "IN_AND_OUT",
+    "lifetime": 250,
+    "tintType": "FOG",
+    "opacity": 0.45
+  },
+  "vertical_fog": {
+    "enabled": true,
+    "density": 0.1,
+    "weather": "ALWAYS",
+    "biomeList": {
+      "entries": [
+        "#c:is_wet",
+        "#c:is_spooky",
+        "#c:climate_wet"
+      ],
+      "isWhitelist": true
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:substrate_overworld",
+        "#minecraft:dirt"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "gravity": 0.0,
+    "windStrength": 0.0,
+    "stormWindStrength": 0.0,
+    "rotationAmount": 0.0,
+    "bounciness": 0.0,
+    "lifetime": 250,
+    "opacity": 0.45,
+    "fadeType": "IN_AND_OUT",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "spriteLocations": [
+      "particlerain:horizontal_fog"
+    ],
+    "tintType": "FOG",
+    "rotationType": "VERTICAL"
+  },
+  "fog_after_rain": {
+    "density": 0.1,
+    "gravity": 0,
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "weather": "AFTER_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:plains",
+        "minecraft:meadow",
+        "#c:is_windswept"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:dirt",
+        "#minecraft:substrate_overworld"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "spriteLocations": [
+      "particlerain:fog_translucent"
+    ],
+    "rotationType": "HORIZONTAL",
+    "renderType": "BLENDED",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "fadeType": "IN_AND_OUT",
+    "lifetime": 250,
+    "tintType": "FOG",
+    "opacity": 0.45
+  },
+  "vertical_fog_after_rain": {
+    "density": 0.1,
+    "weather": "AFTER_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:plains",
+        "minecraft:meadow",
+        "#c:is_windswept"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:substrate_overworld",
+        "#minecraft:dirt"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "gravity": 0.0,
+    "windStrength": 0.0,
+    "stormWindStrength": 0.0,
+    "rotationAmount": 0.0,
+    "bounciness": 0.0,
+    "lifetime": 250,
+    "opacity": 0.45,
+    "fadeType": "IN_AND_OUT",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "spriteLocations": [
+      "particlerain:horizontal_fog"
+    ],
+    "tintType": "FOG",
+    "rotationType": "VERTICAL"
+  },
+  "ripple": {
+    "particleStyle": "CUSTOM",
+    "gravity": 0,
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "blockList": {
+      "entries": [
+        "minecraft:water",
+        "puddleflood:puddle"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "BLOCK_TOP",
+    "animateSprites": true,
+    "spriteLocations": [
+      "particlerain:ripple_0",
+      "particlerain:ripple_1",
+      "particlerain:ripple_2",
+      "particlerain:ripple_3",
+      "particlerain:ripple_4",
+      "particlerain:ripple_5",
+      "particlerain:ripple_6",
+      "particlerain:ripple_7"
+    ],
+    "rotationType": "HORIZONTAL",
+    "renderType": "TRANSLUCENT",
+    "size": 0.25,
+    "fadeType": "OUT",
+    "lifetime": 7,
+    "tintType": "WATER",
+    "density": 0.3
+  }
+}

@@ -1,0 +1,12 @@
+name = "enhancedai-4.3.9.0"
+filename = "enhancedai-4.3.9.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TDdoftI1/versions/nxkFS0zd/enhancedai-4.3.9.0.jar"
+hash-format = "sha512"
+hash = "07ce8d31adf2f4826fae4f0e73562deac784e34569396033dcb619adef646617053f06813d929174a54e97d2d033dd055a6023609486f54fa99e7740a5c9db8e"
+
+[update.modrinth]
+mod-id = "TDdoftI1"
+version = "nxkFS0zd"

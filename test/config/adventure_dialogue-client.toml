@@ -1,0 +1,26 @@
+#Letters per second for the typewriter text. 0 shows each line at once.
+# Default: 40
+# Range: 0 ~ 1000
+typewriterSpeed = 40
+
+[breathMeter]
+	#Moves the breath meter sideways (pixels, positive = right), if another mod draws in the same spot.
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetX = 0
+	#Moves the breath meter up or down (pixels, positive = down).
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetY = 0
+
+[needs]
+	#Small icons left of the hotbar for what your character needs right now (food, water, warmth, rest...).
+	show = true
+	#Moves the needs icons sideways (pixels, positive = right).
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetX = 0
+	#Moves the needs icons up or down (pixels, positive = down).
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetY = 0
